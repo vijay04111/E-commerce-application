@@ -1,0 +1,170 @@
+/* ================= NEW COLLECTIONS SECTION ================= */
+
+.new-collections {
+  width: 100%;
+  padding: 80px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-x: hidden;
+  background: linear-gradient(
+    180deg,
+    #fff7fb 0%,
+    #fdeef5 40%,
+    #ffffff 100%
+  );
+}
+
+/* heading */
+.new-collections h1 {
+  font-size: 42px;
+  font-weight: 600;
+  color: #171717;
+}
+
+/* underline */
+.new-collections hr {
+  width: 160px;
+  height: 3px;
+  border: none;
+  background: #bdbdbd;
+  border-radius: 10px;
+  margin: 16px 0 50px;
+}
+
+/* ================= GRID (DESKTOP) ================= */
+
+.collection {
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 24px;
+  box-sizing: border-box;
+
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 32px;
+}
+
+/* ================= CARD ================= */
+
+.collection > * {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+
+/* image */
+.collection img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 14px;
+  display: block;
+}
+
+/* title */
+.item p {
+  margin-top: 12px;
+  font-size: 15px;
+  color: #444;
+  line-height: 1.5;
+}
+
+/* ================= PRICE ================= */
+
+.item-price {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.item-price-new {
+  font-size: 18px;
+  font-weight: 600;
+  color: #171717;
+}
+
+.item-price-old {
+  font-size: 14px;
+  color: #8c8c8c;
+  text-decoration: line-through;
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 1024px) {
+
+  .collection {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 600px) {
+
+  .new-collections {
+    padding: 40px 0;
+  }
+
+  .new-collections h1 {
+    font-size: 26px;
+    text-align: center;
+  }
+
+  .new-collections hr {
+    width: 110px;
+    margin-bottom: 35px;
+  }
+
+  /* GRID → single column */
+  .collection {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding: 0 16px;
+    justify-items: center;       /* 🔥 CARD CENTER */
+  }
+
+  /* CARD */
+  .collection > * {
+    width: 100%;
+    max-width: 320px;            /* 🔥 CARD SIZE CONTROL */
+    align-items: center;
+  }
+
+  /* IMAGE */
+  .collection img {
+    width: 100%;
+    max-width: 280px;            /* 🔥 IMAGE SMALL */
+    aspect-ratio: 3 / 4;
+    border-radius: 14px;
+    margin: 0 auto;              /* 🔥 PERFECT CENTER */
+  }
+
+  /* TEXT */
+  .item p {
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  /* PRICE */
+  .item-price {
+    justify-content: center;
+  }
+
+  .item-price-new {
+    font-size: 16px;
+  }
+
+  .item-price-old {
+    font-size: 13px;
+  }
+}
+
+/* 
+old price our new price ek line me chaiye unke bichame 9px gap chaiye */

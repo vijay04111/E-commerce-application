@@ -1,0 +1,32 @@
+.breadcrum{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #5e5e5e;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 60px 170px;
+    text-transform: capitalize;
+    flex-wrap: wrap;         
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px){
+    .breadcrum{
+        margin: 20px 16px;    
+        font-size: 14px;     
+        gap: 6px;
+    }
+
+    .breadcrum img{
+        width: 10px;        
+    }
+}
+
+/* ================= SMALL MOBILE ================= */
+@media (max-width: 480px){
+    .breadcrum{
+        font-size: 13px;
+        margin: 16px 12px;
+    }
+}

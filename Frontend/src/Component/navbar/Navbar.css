@@ -1,0 +1,186 @@
+/* ================= NAVBAR BASE ================= */
+.shopper-navbar {
+  background: #ffffff;
+  border-bottom: 1px solid #eee;
+  min-height: 70px;            
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+/* ================= BRAND / LOGO ================= */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  padding: 0;
+}
+
+.logo-img {
+  height: 83px;              
+  width: auto;
+  object-fit: contain;
+}
+
+/* ================= MENU ================= */
+.shopper-menu {
+  display: flex;
+  gap: 32px;
+}
+
+/* ================= MENU LINKS ================= */
+.nav-link {
+  color: #6f2dbd !important;
+  font-weight: 500;
+  position: relative;
+  padding-bottom: 6px;
+  text-decoration: none;
+}
+
+/* ================= UNDERLINE  ================= */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  background: #ff3b3b;
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s ease;
+}
+
+.nav-link:focus::after,
+.nav-link:focus-visible::after,
+.nav-link:active::after {
+  transform: scaleX(1);
+}
+
+/* ================= RIGHT ACTIONS ================= */
+.right-actions {
+  display: flex;
+  align-items: center;
+  padding-right: 48px;          
+}
+
+/* Login button */
+.login-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid #999;
+  border-radius: 25px;
+  padding: 6px 20px;
+  background: transparent;
+  color: #333;
+  font-weight: 500;
+  text-decoration: none;
+  margin-right: 22px;
+
+
+  /* <<<<  >>>> */
+  transition: none !important;
+  animation: none !important;
+  outline: none;
+  box-shadow: none;
+}
+
+/* <<<<< >>>> */
+.login-btn:hover {
+  background: transparent;
+  color: #333;
+  border: 1.5px solid #999;
+
+  transition: none !important;
+  box-shadow: none;
+}
+
+/* <<<<<< >>>>> */
+.login-btn:focus,
+.login-btn:focus-visible,
+.login-btn:active {
+  background: transparent;
+  color: #333;
+  border: 1.5px solid #999;
+
+  outline: none;
+  box-shadow: none;
+  transition: none !important;
+}
+
+
+
+/* Cart */
+.cart-icon {
+  position: relative;
+  font-size: 22px;
+  color: #000;
+  text-decoration: none;
+  margin-right: 18px;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background: red;
+  color: #fff;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+/* ================= MOBILE DRAWER ================= */
+@media (max-width: 991px) {
+
+  .shopper-navbar {
+    min-height: 60px;
+  }
+
+  .logo-img {
+    height: 32px;
+  }
+
+  /* <<<<<  >>>>> */
+  .navbar-collapse {
+    position: absolute;
+    top: 100%;
+    right: 16px;
+    width: auto;
+  }
+
+  .navbar-collapse.show {
+    display: block;
+  }
+
+  /* <<<<<  >>>>>*/
+  .navbar-collapse.show .navbar-nav {
+    flex-direction: column !important;
+    align-items: flex-start;
+    gap: 14px;
+    width: 190px;
+    padding: 16px;
+    background: #ffffff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  }
+
+  .navbar-collapse.show .nav-link {
+    width: 100%;
+    white-space: nowrap;
+  }
+
+  /* right side spacing mobile me kam */
+  .right-actions {
+    padding-right: 16px;
+  }
+}
+@media (max-width: 768px) {
+  .navbar-collapse {
+    background: #fff;
+    z-index: 1200;
+  }
+}
+

@@ -1,0 +1,109 @@
+/* ========== HERO BASE ========== */
+.hero-bg {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(
+    180deg,
+    #fde9f5 0%,
+    #fdf0fa 45%,
+    #ffffff 75%
+  );
+}
+
+/* ========== LEFT TEXT ========== */
+.hero-text {
+  padding-left: 32px;
+  padding-right: 32px;
+}
+
+/* top small text */
+.hero-top-text {
+  font-size: 12px;
+  letter-spacing: 1.2px;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 16px;
+}
+
+/* main heading */
+.hero-title {
+  font-size: 80px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: #000;
+}
+
+/* emoji / symbol */
+.hero-hand {
+  display: inline-block;
+  filter: hue-rotate(200deg) saturate(2);
+}
+
+/* ===== Latest Collection BUTTON (RED) ===== */
+.hero-btn {
+  background-color: #ff3b3b;   /* 🔴 red */
+  color: #ffffff;
+  border-radius: 30px;
+  padding: 12px 98px;
+  border: none;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.hero-btn:hover {
+  background-color: #e60000;
+  color: #ffffff;
+}
+
+/* ========== HERO IMAGE ========== */
+.hero-image {
+  padding-right: 12px;
+}
+
+.hero-img {
+  max-width: 92%;
+  max-height: 560px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* ========== MOBILE ========== */
+@media (max-width: 768px) {
+  .hero-bg {
+    padding-top: 80px;
+    align-items: flex-start;
+    text-align: center;
+    
+  }
+
+  .hero-text {
+    padding: 0;
+    margin-bottom: 40px;
+  }
+
+  .hero-title {
+    font-size: 42px;
+  }
+
+  .hero-img {
+    max-width: 95%;
+  }
+}
+
+/* ========== LARGE SCREEN ========== */
+@media (min-width: 1200px) {
+  .hero-bg {
+    padding-top: 0;
+
+  }
+
+  .hero-text {
+    padding-right: 24px;
+  }
+
+  .hero-img {
+    max-width: 96%;
+  }
+}

@@ -1,0 +1,119 @@
+/* ================= NEWSLETTER SECTION ================= */
+
+.newsletter{
+  width: 90%;
+  max-width: 1100px;
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  padding: 40px 24px;
+  margin-bottom: 120px;
+  background: linear-gradient(
+    180deg,
+    #fde9f5 0%,
+    #fdf0fa 45%,
+    #ffffff 75%
+  );
+  gap: 20px;
+  text-align: center;
+}
+
+/* ================= HEADING ================= */
+
+.newsletter h1{
+  color: #454545;
+  font-size: 52px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+/* ================= PARAGRAPH ================= */
+
+.newsletter p{
+  color: #454545;
+  font-size: 18px;
+}
+
+/* ================= INPUT CONTAINER ================= */
+
+.newsletter div{
+  display: flex;
+  align-items: center;
+  background: white;
+  width: 100%;
+  max-width: 650px;
+  height: 60px;
+  border-radius: 50px;
+  border: 1px solid #e3e3e3;
+  overflow: hidden;
+}
+
+/* ================= INPUT ================= */
+
+.newsletter input{
+  flex: 1;
+  border: none;
+  outline: none;
+  padding-left: 20px;
+  color: #616161;
+  font-family: poppins;
+  font-size: 15px;
+}
+
+/* ================= BUTTON ================= */
+
+.newsletter div button{
+  height: 100%;
+  padding: 0 28px;
+  background: black;
+  color: white;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+  border-radius: 0 50px 50px 0;
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 1024px){
+  .newsletter h1{
+    font-size: 42px;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px){
+  .newsletter{
+    min-height: auto;
+    padding: 50px 16px;
+  }
+
+  .newsletter h1{
+    font-size: 32px;
+  }
+
+  .newsletter p{
+    font-size: 16px;
+  }
+
+  .newsletter div{
+    flex-direction: column;
+    height: auto;
+    border-radius: 16px;
+  }
+
+  .newsletter input{
+    width: 100%;
+    padding: 14px;
+    text-align: center;
+  }
+
+  .newsletter div button{
+    width: 100%;
+    border-radius: 0 0 16px 16px;
+  }
+}
